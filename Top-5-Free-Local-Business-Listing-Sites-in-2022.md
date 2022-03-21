@@ -118,8 +118,8 @@ So, if your company meets the prerequisites, go ahead and submit an application 
 
 Many local business listing sites and portals provide free company listings to millions of businesses worldwide. However, in order to receive a free listing, the organization in question must complete a few simple steps:
 
-Step 1: Make a list of all the available business listing sites in India that are relevant to the business category.
-Step 2: Now browse to the site's business area and select the appropriate option to add the listing.
-Step 3: You will be given an online form to complete in this step. The path is divided into sections that must be filled in with the necessary facts and information about the company.
-Step 4: After you've updated all of the necessary information, you'll need to submit the form. The verification procedure will now begin. The free business listing site verifies your information either by phone, text, or mail.
-Step 5: Verification takes a different amount of time depending on the site. It happens instantly on a few sites. However, some sites may take anything from 24 hours to 3-5 business days. Your listing goes live on the internet once your verification is complete.
+1. Make a list of all the available business listing sites in India that are relevant to the business category.
+2. Now browse to the site's business area and select the appropriate option to add the listing.
+3. You will be given an online form to complete in this step. The path is divided into sections that must be filled in with the necessary facts and information about the company.
+4. After you've updated all of the necessary information, you'll need to submit the form. The verification procedure will now begin. The free business listing site verifies your information either by phone, text, or mail.
+5. Verification takes a different amount of time depending on the site. It happens instantly on a few sites. However, some sites may take anything from 24 hours to 3-5 business days. Your listing goes live on the internet once your verification is complete.
